@@ -7,7 +7,7 @@
 
 <div align="center">
   <img src="https://napoli.esn.it/satellitenew/sites/esnnapoli.it/files/FedericoII.jpg" height="20%" width="20%", style="padding: 5px;">
-  <img src="https://th.bing.com/th/id/OIP.KbIGRsHkdRj-Ao8nM3VTGAAAAA?rs=1&pid=ImgDetMain" height="25%" width="25%", style="padding: 5px;">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2P2Km9hX0TrFeGFmPw9jP9xHdZJQg-5FS1MmW8lZSz8_f13t0CzgbZQ&s=10" height="25%" width="25%", style="padding: 5px;">
   <img src="https://picuslab.dieti.unina.it/images/hp-slider/Image_Logo5.png" height="20%" width="20%", style="padding: 5px;">
 </div>
 
